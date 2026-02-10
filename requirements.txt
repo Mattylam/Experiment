@@ -77,7 +77,7 @@ pathy==0.10.2
 Pillow==10.0.0
 ply==3.11
 preshed==3.0.8
-protobuf==4.24.3
+protobuf==5.29.6
 psutil==5.9.5
 pycodestyle==2.11.0
 pydantic==2.3.0
